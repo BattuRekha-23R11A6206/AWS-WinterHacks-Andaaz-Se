@@ -1,0 +1,31 @@
+# NEVER commit AWS keys or secrets
+.env
+.env.*
+*.pem
+credentials
+.aws/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node / React
+node_modules/
+dist/
+build/
+
+# Local test output and media (videos are large, don't commit them)
+pipeline/output/
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.m4a
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
